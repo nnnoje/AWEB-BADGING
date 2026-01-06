@@ -1,0 +1,73 @@
+<nav>
+  <ul>
+    <li><a routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{exact: true}">Home</a></li>
+    <li><a routerLink="/partners" routerLinkActive="active">Our Partners</a></li>
+    <li><a routerLink="/about" routerLinkActive="active">About the Organization</a></li>
+    <li><a routerLink="/joinus" routerLinkActive="active">Join Us!</a></li>
+  </ul>
+</nav>
+
+<section class="hero" [style.background-image]="'url(https://cdn.gaijinpot.com/app/uploads/sites/6/2016/02/Mount-Fuji-New.jpg)'">
+  <div class="hero-content">
+    <h1>Our Partners</h1>
+    <p>You can achieve a very impressive effect by using our animated navbar, which is transparent on start, and change the color after the scroll.</p>
+    <button class="cta-button">Become a Sponsor</button>
+  </div>
+</section>
+
+<div class="content">
+  <h2>Below are our Corporate Partners</h2>
+
+  <table class="partners-table">
+    <thead>
+      <tr>
+        <th>Company</th>
+        <th>Trademark</th>
+        <th>Sponsorship</th>
+        <th>Go to Website</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Microsoft</td>
+        <td>
+          <div class="logo-container">
+            <img src="https://static.vecteezy.com/system/resources/previews/027/127/473/non_2x/microsoft-logo-microsoft-icon-transparent-free-png.png" alt="Microsoft">
+          </div>
+        </td>
+        <td>Platinum</td>
+        <td><a href="https://www.microsoft.com/en-ph/" target="_blank" class="website-link">View website</a></td>
+      </tr>
+      <tr>
+        <td>Apple, Inc.</td>
+        <td>
+          <div class="logo-container">
+            <img src="https://yt3.googleusercontent.com/s5hlNKKDDQWjFGzYNnh8UeOW2j2w6id-cZGx7GdAA3d5Fu7zEi7ZMXEyslysuQUKigXNxtAB=s900-c-k-c0x00ffffff-no-rj" alt="Apple">
+          </div>
+        </td>
+        <td>Gold</td>
+        <td><a href="https://www.apple.com/ph/" target="_blank" class="website-link">View website</a></td>
+      </tr>
+      <tr>
+        <td>Amazon</td>
+        <td>
+          <div class="logo-container">
+            <img src="https://1000logos.net/wp-content/uploads/2016/10/Amazon-logo-meaning.jpg" alt="Amazon">
+          </div>
+        </td>
+        <td>Silver</td>
+        <td><a href="https://www.amazon.com/" target="_blank" class="website-link">View website</a></td>
+      </tr>
+      <tr>
+        <td>Google, Inc.</td>
+        <td>
+          <div class="logo-container">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Google_Favicon_2025.svg/1175px-Google_Favicon_2025.svg.png" alt="Google">
+          </div>
+        </td>
+        <td>Bronze</td>
+        <td><a href="https://www.google.com/webhp?hl=en&sa=X&ved=0ahUKEwiike_h4vWRAxWcbvUHHWI9AkUQPAgK" target="_blank" class="website-link">View website</a></td>
+      </tr>
+    </tbody>
+  </table>
+</div>
